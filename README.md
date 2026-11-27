@@ -2,7 +2,7 @@
 
 C++ programs from the DSA Class folder. Each question is a standalone program.
 
-The supplied folder contains Assignments 1, 2, 3, 5, 6, 7 and 8. Assignments 9 (Graphs) and 10 (Hashing) have been added. Assignment 4 was not present in the supplied folder.
+The supplied folder contains Assignments 1, 2, 3, 5, 6, 7 and 8. Assignments 9 (Graphs) and 10 (Hashing) have been added.
 
 ## Compile and run
 
